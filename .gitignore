@@ -1,0 +1,18 @@
+# sekrety centralki
+*.key
+*.pem
+*.srl
+*.csr
+.env
+# baza i dane
+*.db
+# Python
+__pycache__/
+*.pyc
+venv/
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
